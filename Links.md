@@ -8,3 +8,6 @@
 
 # Node Modules
 ### [slack-bot-api](https://github.com/mishk0/slack-bot-api)
+
+# Medium
+### [how-to-build-a-slackbot](https://medium.com/@alexstroulger/how-to-build-a-slackbot-600635b12a38)
